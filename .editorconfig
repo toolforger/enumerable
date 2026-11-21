@@ -1,0 +1,20 @@
+# Topmost EditorConfig file, see https://editorconfig.org/
+root = true
+
+[*]
+# Unix-style line end. Editors that cannot handle this exist but have become irrelevant in developers' lives.
+end_of_line = lf
+# Having trailing whitespace in files just invites error and spurious differences in git diff.
+trim_trailing_whitespace = true
+# Each file should end with an empty line to avoid clutter in git diff.
+insert_final_newline = true
+# Avoids clutter in git diff and avoids tab interpretation woes, at the expense of an insignificant waste of disk space.
+indent_style = space
+# Arbitrary but should be consistent within a project. Typical values would be 2, 4, and 8.
+indent_size = 2
+# Don't bother with anything other than UTF-8 nowadays.
+charset = utf-8
+
+[*.md]
+# Unfortunately, Markdown does use significant trailing whitespace.
+trim_trailing_whitespace = false
